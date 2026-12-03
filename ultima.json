@@ -1,6 +1,6 @@
 {
-  "version": "2.58.31",
-  "date": "2026-11-29",
-  "notes": "\"Non posso parlare\" si può attivare su più radio insieme: in console seleziona le radio, poi \"Audio e tasti\", sezione \"Non posso parlare\".",
-  "file": "pacchetti/easyptt-talk-server-2.58.31-linux.tar.gz"
+  "version": "2.58.32",
+  "date": "2026-12-03",
+  "notes": "Attivazione a voce (VOX) per le radio: in console, nella scheda della radio, \"Attivazione a voce\" con sensibilità bassa, media o alta; la radio trasmette quando l'operatore parla, senza premere il PTT (serve l'app 1.56.30). In centrale sotto \"Parla\" si vede il canale su cui si parla.",
+  "file": "pacchetti/easyptt-talk-server-2.58.32-linux.tar.gz"
 }
