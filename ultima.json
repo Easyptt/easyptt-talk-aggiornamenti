@@ -1,6 +1,6 @@
 {
-  "version": "2.58.34",
+  "version": "2.58.35",
   "date": "2026-12-04",
-  "notes": "Console: ricaricando la pagina si resta dentro, non serve accedere di nuovo. Configurazione via USB: dopo l'attivazione della SIM la console riavvia la radio da sola e si può passare subito alla radio successiva; un avviso dice quando la radio è in linea.",
-  "file": "pacchetti/easyptt-talk-server-2.58.34-linux.tar.gz"
+  "notes": "Centrale: quando una radio manda un messaggio alla centrale compare una scheda in alto a destra con Rispondi, e il pallino su Messaggi è rosso con il numero dei non letti. Centrale e console: le finestre di conferma (elimina, chiudi allarme, ecc.) hanno la grafica della pagina invece di quella del browser.",
+  "file": "pacchetti/easyptt-talk-server-2.58.35-linux.tar.gz"
 }
