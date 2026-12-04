@@ -1,6 +1,6 @@
 {
-  "version": "2.58.35",
+  "version": "2.58.36",
   "date": "2026-12-04",
-  "notes": "Centrale: quando una radio manda un messaggio alla centrale compare una scheda in alto a destra con Rispondi, e il pallino su Messaggi è rosso con il numero dei non letti. Centrale e console: le finestre di conferma (elimina, chiudi allarme, ecc.) hanno la grafica della pagina invece di quella del browser.",
-  "file": "pacchetti/easyptt-talk-server-2.58.35-linux.tar.gz"
+  "notes": "Centrale: avviso con scheda e pallino rosso anche per i messaggi scritti nei canali. Video dalle radio più in diretta con rete lenta: con l'app 1.56.40 la qualità si regola sul ritardo vero e il video non resta più indietro di secondi. Aggiornamenti del server più rapidi: copia di sicurezza più leggera prima dell'installazione.",
+  "file": "pacchetti/easyptt-talk-server-2.58.36-linux.tar.gz"
 }
