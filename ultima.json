@@ -1,6 +1,6 @@
 {
-  "version": "2.58.33",
+  "version": "2.58.34",
   "date": "2026-12-04",
-  "notes": "Console: con 15 o più organizzazioni l'elenco a sinistra diventa la pagina \"Tutti i clienti\", con ricerca, filtri (nessuna radio in linea, licenze in scadenza) e ordinamento; a sinistra restano i preferiti (stella) e gli ultimi clienti aperti. \"Vai a…\" (o Ctrl+K) trova un cliente o una radio per nome.",
-  "file": "pacchetti/easyptt-talk-server-2.58.33-linux.tar.gz"
+  "notes": "Console: ricaricando la pagina si resta dentro, non serve accedere di nuovo. Configurazione via USB: dopo l'attivazione della SIM la console riavvia la radio da sola e si può passare subito alla radio successiva; un avviso dice quando la radio è in linea.",
+  "file": "pacchetti/easyptt-talk-server-2.58.34-linux.tar.gz"
 }
