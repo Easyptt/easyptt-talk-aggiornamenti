@@ -1,6 +1,6 @@
 {
-  "version": "2.58.38",
+  "version": "2.58.39",
   "date": "2026-12-09",
-  "notes": "Centrale: nuovo suono per l'SOS, una sirena molto più forte e senza pause, che diventa più rapida se dopo 20 secondi nessuno prende in carico l'allarme; gli allarmi di sensori e telecamere hanno un suono diverso, così non si confondono con l'SOS di una persona.",
-  "file": "pacchetti/easyptt-talk-server-2.58.38-linux.tar.gz"
+  "notes": "Centrale e console anche in inglese: si sceglie dal menu del profilo o dalla pagina di accesso (di base resta l'italiano). La pagina di ascolto degli ospiti segue la lingua del telefono. Nella console, finestra dell'organizzazione: nuova voce \"Lingua delle app delle radio\" (con l'app Android 1.57.0 e iPhone 1.32.0).",
+  "file": "pacchetti/easyptt-talk-server-2.58.39-linux.tar.gz"
 }
