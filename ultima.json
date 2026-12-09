@@ -1,6 +1,6 @@
 {
-  "version": "2.58.36",
-  "date": "2026-12-04",
-  "notes": "Centrale: avviso con scheda e pallino rosso anche per i messaggi scritti nei canali. Video dalle radio più in diretta con rete lenta: con l'app 1.56.40 la qualità si regola sul ritardo vero e il video non resta più indietro di secondi. Aggiornamenti del server più rapidi: copia di sicurezza più leggera prima dell'installazione.",
-  "file": "pacchetti/easyptt-talk-server-2.58.36-linux.tar.gz"
+  "version": "2.58.37",
+  "date": "2026-12-09",
+  "notes": "Centrale: l'elenco delle radio resta sempre visibile anche con sensori e localizzatori; nei Messaggi si sceglie sempre a chi scrivere e sotto ogni messaggio ricevuto c'è Rispondi; il video di una radio si apre accanto alla scheda e non più sotto; le etichette sulla mappa non si coprono più; allarmi e messaggi possono arrivare anche come notifica del computer quando la centrale non è in primo piano (si accende da Audio e PTT). Console: primi passi guidati per un cliente nuovo, azioni sulle radio selezionate sempre in vista. Sensori: un allarme chiuso non torna più dopo un riavvio del server. Accessi e collegamenti più protetti.",
+  "file": "pacchetti/easyptt-talk-server-2.58.37-linux.tar.gz"
 }
