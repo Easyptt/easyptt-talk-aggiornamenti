@@ -1,6 +1,6 @@
 {
-  "version": "2.58.39",
-  "date": "2026-12-09",
-  "notes": "Centrale e console anche in inglese: si sceglie dal menu del profilo o dalla pagina di accesso (di base resta l'italiano). La pagina di ascolto degli ospiti segue la lingua del telefono. Nella console, finestra dell'organizzazione: nuova voce \"Lingua delle app delle radio\" (con l'app Android 1.57.0 e iPhone 1.32.0).",
-  "file": "pacchetti/easyptt-talk-server-2.58.39-linux.tar.gz"
+  "version": "2.58.40",
+  "date": "2026-12-11",
+  "notes": "Mappe: una radio in linea con la posizione di oltre un'ora fa non compare più sulla mappa (poteva essere da tutt'altra parte); nella sua scheda c'è scritto. Oltre 10 minuti il segnaposto è più chiaro. In allarme l'ultima posizione si vede sempre. Console, scheda della radio: nuovo pulsante \"Aggiorna ora\" per installare subito la versione nuova dell'app (radio Android con app 1.57.5 o successiva). Correzioni di sicurezza del linguaggio di programmazione del server.",
+  "file": "pacchetti/easyptt-talk-server-2.58.40-linux.tar.gz"
 }
