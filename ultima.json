@@ -1,6 +1,6 @@
 {
-  "version": "2.58.41",
-  "date": "2026-12-14",
-  "notes": "Organizzazioni con sotto-organizzazioni: nelle Impostazioni della sotto-organizzazione, \"Visibile ai livelli superiori\" ha una terza scelta, \"Sì, e possono chiamarle in privato\". Con questa le centrali delle organizzazioni superiori possono parlare in privato e fare chiamate full duplex con le radio della sotto-organizzazione, che possono rispondere. Canali, messaggi e allarmi SOS restano della sotto-organizzazione.",
-  "file": "pacchetti/easyptt-talk-server-2.58.41-linux.tar.gz"
+ "version": "2.58.42",
+ "date": "2026-12-14",
+ "notes": "Organizzazioni con sotto-organizzazioni: nelle Impostazioni della sotto-organizzazione la scelta è ora una sola, \"Gestite dai livelli superiori: No / Sì\". Con Sì la centrale dell'organizzazione superiore ha le radio della sotto-organizzazione nel suo elenco e sulla mappa come le proprie (con il nome della sotto-organizzazione e un filtro), ne usa i canali (ascolto e trasmissione), scrive e riceve messaggi, chiama, apre video e percorsi, e riceve gli SOS come allarmi propri, con suono, presa in carico e chiusura. La sotto-organizzazione continua a fare tutto come prima e vede chi è intervenuto dall'alto. Con la cifratura end-to-end arrivano solo gli SOS. Console, Configura via USB: se la radio non risponde al collegamento, dopo 20 secondi compare cosa fare e la finestra si chiude.",
+ "file": "pacchetti/easyptt-talk-server-2.58.42-linux.tar.gz"
 }
