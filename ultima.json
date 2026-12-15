@@ -1,6 +1,6 @@
 {
- "version": "2.58.42",
- "date": "2026-12-14",
- "notes": "Organizzazioni con sotto-organizzazioni: nelle Impostazioni della sotto-organizzazione la scelta è ora una sola, \"Gestite dai livelli superiori: No / Sì\". Con Sì la centrale dell'organizzazione superiore ha le radio della sotto-organizzazione nel suo elenco e sulla mappa come le proprie (con il nome della sotto-organizzazione e un filtro), ne usa i canali (ascolto e trasmissione), scrive e riceve messaggi, chiama, apre video e percorsi, e riceve gli SOS come allarmi propri, con suono, presa in carico e chiusura. La sotto-organizzazione continua a fare tutto come prima e vede chi è intervenuto dall'alto. Con la cifratura end-to-end arrivano solo gli SOS. Console, Configura via USB: se la radio non risponde al collegamento, dopo 20 secondi compare cosa fare e la finestra si chiude.",
- "file": "pacchetti/easyptt-talk-server-2.58.42-linux.tar.gz"
+ "version": "2.58.43",
+ "date": "2026-12-15",
+ "notes": "Console, scheda dell'operatore di centrale di un'organizzazione superiore: ora spiega che la centrale vede e gestisce anche le radio delle sotto-organizzazioni gestite dai livelli superiori (con i loro nomi) e che, senza radio spuntate, le segue tutte.",
+ "file": "pacchetti/easyptt-talk-server-2.58.43-linux.tar.gz"
 }
