@@ -1,6 +1,6 @@
 {
- "version": "2.58.44",
+ "version": "2.58.45",
  "date": "2026-12-17",
- "notes": "Centrale: nell'elenco delle radio compaiono anche le altre centrali, in linea o no (nella piramide anche quelle delle sedi e dei livelli superiori), con Chiamata PTT e Chiamata full duplex. Scheda della radio con due pulsanti distinti: Chiamata PTT e Chiamata full duplex. Punti sulla mappa: tipi personalizzati con nome, icona e colore (le app li mostrano dalla versione Android 1.58.1 e iPhone 1.33.1). Corretto un falso cambio di licenze che rimandava le impostazioni a tutte le radio dopo ogni modifica in console.",
- "file": "pacchetti/easyptt-talk-server-2.58.44-linux.tar.gz"
+ "notes": "Piano Lite legato al telefono: un account Lite funziona solo sul primo telefono su cui entra; da un altro telefono l'accesso è rifiutato finché EasyPTT non lo sblocca dalla console (scheda della radio, Dispositivo). Serve l'app Android 1.58.2 o iPhone 1.33.2; con le app precedenti l'account entra finché non è legato.",
+ "file": "pacchetti/easyptt-talk-server-2.58.45-linux.tar.gz"
 }
