@@ -1,6 +1,6 @@
 {
- "version": "2.58.43",
- "date": "2026-12-15",
- "notes": "Console, scheda dell'operatore di centrale di un'organizzazione superiore: ora spiega che la centrale vede e gestisce anche le radio delle sotto-organizzazioni gestite dai livelli superiori (con i loro nomi) e che, senza radio spuntate, le segue tutte.",
- "file": "pacchetti/easyptt-talk-server-2.58.43-linux.tar.gz"
+ "version": "2.58.44",
+ "date": "2026-12-17",
+ "notes": "Centrale: nell'elenco delle radio compaiono anche le altre centrali, in linea o no (nella piramide anche quelle delle sedi e dei livelli superiori), con Chiamata PTT e Chiamata full duplex. Scheda della radio con due pulsanti distinti: Chiamata PTT e Chiamata full duplex. Punti sulla mappa: tipi personalizzati con nome, icona e colore (le app li mostrano dalla versione Android 1.58.1 e iPhone 1.33.1). Corretto un falso cambio di licenze che rimandava le impostazioni a tutte le radio dopo ogni modifica in console.",
+ "file": "pacchetti/easyptt-talk-server-2.58.44-linux.tar.gz"
 }
