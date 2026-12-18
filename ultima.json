@@ -1,6 +1,6 @@
 {
- "version": "2.58.45",
- "date": "2026-12-17",
- "notes": "Piano Lite legato al telefono: un account Lite funziona solo sul primo telefono su cui entra; da un altro telefono l'accesso è rifiutato finché EasyPTT non lo sblocca dalla console (scheda della radio, Dispositivo). Serve l'app Android 1.58.2 o iPhone 1.33.2; con le app precedenti l'account entra finché non è legato.",
- "file": "pacchetti/easyptt-talk-server-2.58.45-linux.tar.gz"
+ "version": "2.58.46",
+ "date": "2026-12-18",
+ "notes": "Console: organizzazioni con sedi navigabili. Percorso in alto cliccabile per salire di livello e passare alle sedi vicine; nuova scheda Struttura con tutte le sedi ad albero (radio in linea, centrali, licenze, allarmi); radio e canali di tutta la struttura con la sede accanto; licenze di ogni sede in un'unica tabella. Le modifiche si fanno sempre dentro la sede.",
+ "file": "pacchetti/easyptt-talk-server-2.58.46-linux.tar.gz"
 }
