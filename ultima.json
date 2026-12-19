@@ -1,6 +1,6 @@
 {
- "version": "2.58.46",
- "date": "2026-12-18",
- "notes": "Console: organizzazioni con sedi navigabili. Percorso in alto cliccabile per salire di livello e passare alle sedi vicine; nuova scheda Struttura con tutte le sedi ad albero (radio in linea, centrali, licenze, allarmi); radio e canali di tutta la struttura con la sede accanto; licenze di ogni sede in un'unica tabella. Le modifiche si fanno sempre dentro la sede.",
- "file": "pacchetti/easyptt-talk-server-2.58.46-linux.tar.gz"
+ "version": "2.58.47",
+ "date": "2026-12-19",
+ "notes": "Licenze con scadenze diverse per gruppi di radio: in Licenze > Funzioni singole si aggiunge una seconda riga della stessa licenza e con \"Radio…\" la si riserva a radio precise (per esempio le prime 5 fino a luglio, le altre fino a dicembre). Quando una riga scade perdono la funzione solo le sue radio. La scheda della radio mostra la scadenza della licenza riservata. Corretto il conteggio degli avvisi nelle licenze delle sedi.",
+ "file": "pacchetti/easyptt-talk-server-2.58.47-linux.tar.gz"
 }
